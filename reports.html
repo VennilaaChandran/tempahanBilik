@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Tempahan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #4CAF50;
+            overflow: hidden;
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: #fff;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #45a049;
+        }
+
+        .navbar .right {
+            float: right;
+        }
+
+        @media screen and (max-width: 600px) {
+            .navbar a {
+                float: none;
+                width: 100%;
+                text-align: left;
+            }
+        }
+
+        /* Content */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .summary {
+            text-align: center;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="booking.html">Tempah Bilik</a>
+        <a href="profile.html">Profil</a>
+        <a href="reports.html">Laporan</a>
+        <a href="login.html" class="right">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h2>Laporan Tempahan Bilik</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Bil</th>
+                    <th>Nama</th>
+                    <th>Bilik</th>
+                    <th>Tarikh Tempahan</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Ak</td>
+                    <td>Bilik single</td>
+                    <td>2026-03-01</td>
+                    <td>Dikonfirmasi</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Sanmathy</td>
+                    <td>Bilik double</td>
+                    <td>2026-03-02</td>
+                    <td>Dikonfirmasi</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>bhvks</td>
+                    <td>Bilik suite</td>
+                    <td>2026-03-03</td>
+                    <td>Batal</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>huka</td>
+                    <td>Bilik single</td>
+                    <td>2026-03-04</td>
+                    <td>Dikonfirmasi</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <script src="reports.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Utama</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #ed0af9;
+            overflow: hidden;
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: #0c04ff;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #45a049;
+        }
+
+        .navbar .right {
+            float: right;
+        }
+
+        @media screen and (max-width: 600px) {
+            .navbar a {
+                float: none;
+                width: 100%;
+                text-align: left;
+            }
+        }
+
+        /* Main container */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #ddd4d4;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .buttons a {
+            padding: 12px 25px;
+            background: #4CAF50;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .buttons a:hover {
+            background: #45a049;
+        }
+
+        .booking-list {
+            margin-top: 20px;
+        }
+
+        .booking-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .booking-list li {
+            background: #f9f9f9;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid #4CAF50;
+        }
+
+        .booking-list li span {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html">Home</a>
+        <a href="booking.html">Tempah Bilik</a>
+        <a href="profile.html">Profil</a>
+        <a href="reports.html">Laporan</a>
+        <a href="login.html" class="right">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Selamat Datang ke Sistem Tempahan Bilik!</h1>
+
+        <div class="booking-list">
+            <h2>Tempahan Terkini</h2>
+            <div id="booking-list">
+                <!-- Senarai tempahan akan dipaparkan di sini -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Ambil tempahan dari localStorage
+        const bookings = JSON.parse(localStorage.getItem('bookings')) || [];
+        const bookingListDiv = document.getElementById('booking-list');
+
+        if(bookings.length === 0){
+            bookingListDiv.innerHTML = '<p>Tiada tempahan setakat ini.</p>';
+        } else {
+            let html = '<ul>';
+            bookings.forEach((b, index) => {
+                html += `<li><span>${b.name}</span> telah menempah "<span>${b.room}</span>" pada ${b.date}</li>`;
+            });
+            html += '</ul>';
+            bookingListDiv.innerHTML = html;
+        }
+    </script>
+
+</body>
+</html>

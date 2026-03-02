@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #4CAF50;
+            overflow: hidden;
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: #fff;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #45a049;
+        }
+
+        .navbar .right {
+            float: right;
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 600px) {
+            .navbar a {
+                float: none;
+                width: 100%;
+                text-align: left;
+            }
+        }
+
+        /* Dashboard Content */
+        .dashboard {
+            padding: 30px;
+        }
+
+        .welcome {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .welcome h1 {
+            margin: 0;
+            color: #333;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            width: 220px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #4CAF50;
+        }
+
+        .card p {
+            color: #555;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="booking.html">Tempah Bilik</a>
+        <a href="profile.html">Profil</a>
+        <a href="reports.html">Laporan</a>
+        <a href="login.html" class="right">Logout</a>
+    </div>
+
+    <!-- Main Dashboard Content -->
+    <div class="dashboard">
+        <div class="welcome">
+            <h1>Selamat Datang,</h1>
+            <p>Ini adalah dashboard sistem anda.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Tempahan Hari Ini</h3>
+                <p>15 tempahan baru telah dibuat.</p>
+            </div>
+            <div class="card">
+                <h3>Bilik Tersedia</h3>
+                <p>12 bilik masih kosong untuk tempahan.</p>
+            </div>
+            <div class="card">
+                <h3>Jumlah Pengguna</h3>
+                <p>120 pengguna berdaftar di sistem.</p>
+            </div>
+            <div class="card">
+                <h3>Laporan Bulanan</h3>
+                <p>Lihat statistik tempahan dan aktiviti.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
